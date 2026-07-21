@@ -230,6 +230,9 @@ spec:
               definition = string
               encoding   = string
             })
+      - name: pubsub_svc_account_email
+        description: The email of the Pub/Sub service account.
+        varType: string
     outputs:
       - name: env_vars
         description: Map of pull subscription IDs, keyed by project_subscription name for environment variables.

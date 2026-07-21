@@ -189,3 +189,9 @@ variable "schema" {
   description = "Schema for the topic."
   default     = null
 }
+
+variable "pubsub_svc_account_email" {
+  type        = string
+  description = "The email of the Pub/Sub service account."
+  default     = null
+}
